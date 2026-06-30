@@ -1,0 +1,23 @@
+export default function IronLow(props) {
+    return (
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            {...props}
+        >
+            <path d="M 19.5 8.5 H 12 C 6 8.5 3 14.5 3 20.5 H 21 L 19 3.5 H 8" />
+            <circle
+                cx="12.5"
+                cy="14.5"
+                r="1.25"
+                fill="currentColor"
+                stroke="none"
+            />
+        </svg>
+    );
+}

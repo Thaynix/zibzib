@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme{
+  --color-chinese-black: #0A1123;
+  --color-ube: #8387C3;
+  --color-cadet-gray: #958BB5;
+  --color-american-blue: #3A3E6C;
+  --color-cool-gray: #BABCAC;
+  --color-off-white: #F5F5F5;
+}
+
+body {
+  background-color: var(--color-off-white);
+  color: var(--color-chinese-black);
+}
+a {
+  color: var(--color-ube);
+  text-decoration: underline;
+}
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: var(--color-chinese-black);
+    color: var(--color-off-white);
+  }
+}
+
